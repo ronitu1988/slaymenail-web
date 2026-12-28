@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Slay Me Nails | Nail &amp; beauty spa</title>
     <meta name="description"
-      content="Slay Me Nails beauty spa. See our nail assets/s and book your appointment online.">
+      content="Slay Me Nails beauty spa. See our nail designs and book your appointment online.">
     <link
       href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,500;6..96,700&family=Figtree:wght@400;600&display=swap"
       rel="stylesheet">
@@ -26,10 +26,14 @@ nav b{font-family:"Bodoni Moda",Georgia,serif;font-size:1.25rem}
 .btn:hover{background:var(--plum)}
 header{text-align:center;padding-top:3rem;padding-bottom:4rem}
 header p{max-width:34rem;margin:1.25rem auto 2rem;font-size:1.15rem}
-.tips{display:flex;justify-content:center;align-items:flex-end;gap:clamp(.4rem,2vw,1rem);margin-top:3.5rem}
-.tips i{width:clamp(2.6rem,9vw,5rem);aspect-ratio:1/2.3;border-radius:50% 50% 40% 40%/42% 42% 18% 18%;background:linear-gradient(105deg,transparent 22%,rgba(255,255,255,.55) 30%,transparent 40%),var(--c)}
-.tips i:nth-child(2),.tips i:nth-child(4){margin-bottom:1.5rem}
-.tips i:nth-child(3){margin-bottom:2.5rem}
+.tips{display:flex;justify-content:center;align-items:flex-end;gap:clamp(.4rem,2vw,1rem);margin-top:3.5rem;perspective:700px}
+.tips button{width:clamp(2.8rem,11vw,5rem);aspect-ratio:1/2.3;border:0;padding:0;cursor:pointer;position:relative;border-radius:50% 50% 40% 40%/42% 42% 18% 18%;background:var(--pink);overflow:hidden;box-shadow:inset -8px 0 14px rgba(0,0,0,.28),inset 6px 0 10px rgba(255,255,255,.4),0 6px 10px rgba(59,13,46,.25);transition:transform .35s,box-shadow .35s}
+.tips button::after{content:"";position:absolute;left:18%;top:10%;width:16%;height:55%;border-radius:99px;background:rgba(255,255,255,.55);filter:blur(2px)}
+.tips button:nth-child(2),.tips button:nth-child(4){margin-bottom:1.5rem}
+.tips button:nth-child(3){margin-bottom:2.5rem}
+.tips button:hover,.tips button.up{transform:translateY(-26px) scale(1.4) rotateY(-22deg) rotateX(8deg);box-shadow:inset -10px 0 16px rgba(0,0,0,.3),inset 6px 0 10px rgba(255,255,255,.45),14px 30px 24px rgba(59,13,46,.35);z-index:2}
+#tipName{margin:1.5rem auto 0;font-weight:600;min-height:1.6em}
+@media(prefers-reduced-motion:reduce){.tips button{transition:none}}
 section{padding:4rem 0}
 .gallery-bg{background:var(--white)}
 .gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:1rem}
@@ -51,6 +55,11 @@ footer p{margin-top:2rem;font-size:.9rem}
 .price{display:flex;justify-content:space-between;gap:1rem}
 .sticky{display:none}
 @media(max-width:600px){.sticky{display:block;position:fixed;left:1rem;right:1rem;bottom:1rem;text-align:center;z-index:5}body{padding-bottom:5rem}}
+.tips svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+.tips button::before{content:"";position:absolute;inset:0;border-radius:inherit;box-shadow:inset -8px 0 14px rgba(0,0,0,.28),inset 6px 0 10px rgba(255,255,255,.4);z-index:1;pointer-events:none}
+.tips button::after{z-index:1;opacity:.6}
+.ic{width:1.2em;height:1.2em;margin-right:.5rem;vertical-align:-.2em;fill:none;stroke:var(--cherry);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+h3{font-family:"Bodoni Moda",Georgia,serif;font-size:1.4rem;margin:1.75rem 0 .5rem}
 </style>
   </head>
   <body>
@@ -59,19 +68,131 @@ footer p{margin-top:2rem;font-size:.9rem}
 
     <header class="wrap">
       <h1>Slay Me Nails</h1>
-      <p>Nail and beauty spa. Pick a assets/ you love, then book your visit
+      <p>Nail and beauty spa. Pick a design you love, then book your visit
         online.</p>
       <a class="btn book" href="#">Book your appointment</a>
-      <div class="tips" aria-hidden="true">
-        <i style="--c:#f29bb8"></i><i style="--c:#b80f4a"></i><i
-          style="--c:#3b0d2e"></i><i style="--c:#d4477a"></i><i
-          style="--c:#e8c3b9"></i>
+      <div class="tips">
+        <button type="button" aria-label="Crystal French"><svg
+            viewBox="0 0 40 92" preserveAspectRatio="none"
+            aria-hidden="true"><defs></defs><rect width="40" height="92"
+              fill="#f7c6d4" /><path d="M0 0H40V20Q20 36 0 20Z"
+              fill="#fff" /><path d="M0 20Q20 36 40 20" fill="none"
+              stroke="#b9975b" stroke-width="1.5" /><circle cx="6" cy="25"
+              r="2.4" fill="#dff6ff" stroke="#b9975b"
+              stroke-width=".7" /><circle cx="5.2" cy="24.2"
+              r="0.7999999999999999" fill="#fff" /><circle cx="13" cy="29"
+              r="2.4" fill="#dff6ff" stroke="#b9975b"
+              stroke-width=".7" /><circle cx="12.2" cy="28.2"
+              r="0.7999999999999999" fill="#fff" /><circle cx="20" cy="30.5"
+              r="2.4" fill="#dff6ff" stroke="#b9975b"
+              stroke-width=".7" /><circle cx="19.2" cy="29.7"
+              r="0.7999999999999999" fill="#fff" /><circle cx="27" cy="29"
+              r="2.4" fill="#dff6ff" stroke="#b9975b"
+              stroke-width=".7" /><circle cx="26.2" cy="28.2"
+              r="0.7999999999999999" fill="#fff" /><circle cx="34" cy="25"
+              r="2.4" fill="#dff6ff" stroke="#b9975b"
+              stroke-width=".7" /><circle cx="33.2" cy="24.2"
+              r="0.7999999999999999" fill="#fff" /><circle cx="20" cy="78" r="4"
+              fill="#dff6ff" stroke="#b9975b" stroke-width=".7" /><circle
+              cx="18.666666666666668" cy="76.66666666666667"
+              r="1.3333333333333333" fill="#fff" /></svg></button>
+        <button type="button" aria-label="Cherry blossom"><svg
+            viewBox="0 0 40 92" preserveAspectRatio="none"
+            aria-hidden="true"><defs><lineargradient id="a" x1="0" y1="0" x2="1"
+                y2="1"><stop offset="0.00" stop-color="#ffe3ec" /><stop
+                  offset="1.00"
+                  stop-color="#f29bb8" /></lineargradient></defs><rect
+              width="40" height="92" fill="url(#a)" /><path
+              d="M-2 88C18 70 8 46 34 20" fill="none" stroke="#5a2a2a"
+              stroke-width="1.8" /><g
+              transform="translate(27 26) scale(1)"><ellipse cy="-5" rx="3.2"
+                ry="5" fill="#fff" transform="rotate(0)" /><ellipse cy="-5"
+                rx="3.2" ry="5" fill="#fff" transform="rotate(72)" /><ellipse
+                cy="-5" rx="3.2" ry="5" fill="#fff"
+                transform="rotate(144)" /><ellipse cy="-5" rx="3.2" ry="5"
+                fill="#fff" transform="rotate(216)" /><ellipse cy="-5" rx="3.2"
+                ry="5" fill="#fff" transform="rotate(288)" /><circle r="2.2"
+                fill="#f5d27a" /></g><g
+              transform="translate(13 54) scale(1.15)"><ellipse cy="-5" rx="3.2"
+                ry="5" fill="#b80f4a" transform="rotate(0)" /><ellipse cy="-5"
+                rx="3.2" ry="5" fill="#b80f4a" transform="rotate(72)" /><ellipse
+                cy="-5" rx="3.2" ry="5" fill="#b80f4a"
+                transform="rotate(144)" /><ellipse cy="-5" rx="3.2" ry="5"
+                fill="#b80f4a" transform="rotate(216)" /><ellipse cy="-5"
+                rx="3.2" ry="5" fill="#b80f4a" transform="rotate(288)" /><circle
+                r="2.2" fill="#f5d27a" /></g><g
+              transform="translate(22 75) scale(0.8)"><ellipse cy="-5" rx="3.2"
+                ry="5" fill="#fff" transform="rotate(0)" /><ellipse cy="-5"
+                rx="3.2" ry="5" fill="#fff" transform="rotate(72)" /><ellipse
+                cy="-5" rx="3.2" ry="5" fill="#fff"
+                transform="rotate(144)" /><ellipse cy="-5" rx="3.2" ry="5"
+                fill="#fff" transform="rotate(216)" /><ellipse cy="-5" rx="3.2"
+                ry="5" fill="#fff" transform="rotate(288)" /><circle r="2.2"
+                fill="#f5d27a" /></g></svg></button>
+        <button type="button" aria-label="Butterfly garden"><svg
+            viewBox="0 0 40 92" preserveAspectRatio="none"
+            aria-hidden="true"><defs><lineargradient id="b" x1="0" y1="0" x2="1"
+                y2="1"><stop offset="0.00" stop-color="#3b0d2e" /><stop
+                  offset="0.50" stop-color="#7b2d8b" /><stop offset="1.00"
+                  stop-color="#3b0d2e" /></lineargradient><lineargradient id="w"
+                x1="0" y1="0" x2="1" y2="1"><stop offset="0.00"
+                  stop-color="#8fe3ff" /><stop offset="1.00"
+                  stop-color="#ff9fd0" /></lineargradient></defs><rect
+              width="40" height="92" fill="url(#b)" /><g
+              transform="translate(20 45) rotate(-12)"><path
+                d="M0 0C3-14 17-15 15-4C14 1 8 2 0 0C11 2 13 12 6 12C2 12 0 5 0 0Z"
+                fill="url(#w)" stroke="#3b0d2e" stroke-width="1" /><g
+                transform="scale(-1 1)"><path
+                  d="M0 0C3-14 17-15 15-4C14 1 8 2 0 0C11 2 13 12 6 12C2 12 0 5 0 0Z"
+                  fill="url(#w)" stroke="#3b0d2e" stroke-width="1" /></g><path
+                d="M0-6V10" stroke="#fff" stroke-width="1.8" /></g><circle
+              cx="9" cy="18" r="1.4" fill="#f5d27a" /><circle cx="29" cy="12"
+              r="1" fill="#f5d27a" /><circle cx="32" cy="68" r="1.6"
+              fill="#f5d27a" /><circle cx="11" cy="72" r="1"
+              fill="#f5d27a" /><circle cx="22" cy="82" r="1.3"
+              fill="#f5d27a" /><circle cx="18" cy="26" r="0.8"
+              fill="#f5d27a" /></svg></button>
+        <button type="button" aria-label="Gold vein marble"><svg
+            viewBox="0 0 40 92" preserveAspectRatio="none"
+            aria-hidden="true"><defs><lineargradient id="m" x1="0" y1="0" x2="1"
+                y2="1"><stop offset="0.00" stop-color="#fff5f8" /><stop
+                  offset="0.33" stop-color="#f6b8cc" /><stop offset="0.67"
+                  stop-color="#fff0f4" /><stop offset="1.00"
+                  stop-color="#d4477a" /></lineargradient></defs><rect
+              width="40" height="92" fill="url(#m)" /><g fill="none"
+              stroke="#c49a45" stroke-linecap="round"><path
+                d="M-2 62C10 52 14 60 22 42S34 30 42 12"
+                stroke-width="1.6" /><path d="M22 42C28 52 24 66 34 80"
+                stroke-width=".9" /><path d="M12 56C8 68 14 74 8 92"
+                stroke-width=".7" /></g><circle cx="22" cy="42" r="3"
+              fill="#dff6ff" stroke="#b9975b" stroke-width=".7" /><circle
+              cx="21.0" cy="41.0" r="1.0" fill="#fff" /></svg></button>
+        <button type="button" aria-label="Galaxy chrome"><svg
+            viewBox="0 0 40 92" preserveAspectRatio="none"
+            aria-hidden="true"><defs><lineargradient id="g" x1="0" y1="0" x2="1"
+                y2="1"><stop offset="0.00" stop-color="#0d0630" /><stop
+                  offset="0.33" stop-color="#4b2a8a" /><stop offset="0.67"
+                  stop-color="#d4477a" /><stop offset="1.00"
+                  stop-color="#163b6b" /></lineargradient></defs><rect
+              width="40" height="92" fill="url(#g)" /><path
+              d="M26 14a11 11 0 1 0 6 19a9 9 0 0 1-6-19Z" fill="#f5d27a" /><path
+              d="M11 40Q11 45 16 45Q11 45 11 50Q11 45 6 45Q11 45 11 40Z"
+              fill="#fff" /><path
+              d="M29 53.5Q29 57 32.5 57Q29 57 29 60.5Q29 57 25.5 57Q29 57 29 53.5Z"
+              fill="#fff" /><path
+              d="M16 67Q16 70 19 70Q16 70 16 73Q16 70 13 70Q16 70 16 67Z"
+              fill="#fff" /><path
+              d="M30 76Q30 80 34 80Q30 80 30 84Q30 80 26 80Q30 80 30 76Z"
+              fill="#fff" /><path
+              d="M9 19.5Q9 22 11.5 22Q9 22 9 24.5Q9 22 6.5 22Q9 22 9 19.5Z"
+              fill="#fff" /></svg></button>
       </div>
+      <p id="tipName" aria-live="polite">Tap a nail to see the design</p>
     </header>
 
     <section class="gallery-bg">
       <div class="wrap">
-        <h2>Our nails</h2>
+        <h2>Our nail designs</h2>
         <div class="filters" id="filters"></div>
         <div class="gallery" id="gallery"></div>
       </div>
@@ -85,8 +206,24 @@ footer p{margin-top:2rem;font-size:.9rem}
             class="price"><span>Gel polish</span><span>$__</span></li><li
             class="price"><span>Acrylic nails</span><span>$__</span></li><li
             class="price"><span>Nail art</span><span>$__</span></li></ul></div>
-      <div><h2>Visit us</h2><ul><li>Your street address, city</li><li>Your phone
-            number</li><li>Your opening hours</li></ul></div>
+      <div><h2>Visit us</h2><ul><li><a
+              href="https://www.google.com/maps/search/?api=1&query=3225+Market+St+Ste+103+Riverside+CA+92501"
+              target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24"
+                aria-hidden="true"><path
+                  d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12Z" /><circle
+                  cx="12" cy="10" r="2.5" /></svg>3225 Market St Ste 103,
+              Riverside, CA 92501</a></li><li><a href="tel:+19518230883"><svg
+                class="ic" viewBox="0 0 24 24" aria-hidden="true"><path
+                  d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2Z" /></svg>(951)
+              823-0883</a></li></ul><h3>Hours of operation</h3><ul><li
+            class="price"><span>Monday</span><span>Closed</span></li><li
+            class="price"><span>Tuesday</span><span>9 AM–7 PM</span></li><li
+            class="price"><span>Wednesday</span><span>9 AM–7 PM</span></li><li
+            class="price"><span>Thursday</span><span>9 AM–7 PM</span></li><li
+            class="price"><span>Friday</span><span>9 AM–7 PM</span></li><li
+            class="price"><span>Saturday</span><span>9 AM–7 PM</span></li><li
+            class="price"><span>Sunday</span><span>10 AM–5
+              PM</span></li></ul></div>
     </section>
 
     <footer>
@@ -99,7 +236,7 @@ footer p{margin-top:2rem;font-size:.9rem}
 
     <dialog id="viewer">
       <img id="big" alt>
-      <p>Love it? Screenshot this assets/ and show it at your visit.</p>
+      <p>Love it? Screenshot this design and show it at your visit.</p>
       <p><a class="btn book" href="#">Book this look</a></p>
       <form method="dialog"><button class="btn"
           style="border:0;cursor:pointer">Close</button></form>
@@ -120,6 +257,14 @@ const PHOTOS = [
 document.querySelectorAll(".book").forEach(a => { a.href = BOOKING_LINK; a.target = "_blank"; a.rel = "noopener"; });
 document.getElementById("year").textContent = new Date().getFullYear();
 
+const tips = [...document.querySelectorAll(".tips button")];
+tips.forEach(t => t.onclick = () => {
+  const on = !t.classList.contains("up");
+  tips.forEach(x => x.classList.remove("up"));
+  t.classList.toggle("up", on);
+  document.getElementById("tipName").textContent = on ? t.getAttribute("aria-label") : "Tap a nail to see the design";
+});
+
 const gallery = document.getElementById("gallery");
 const viewer = document.getElementById("viewer");
 const big = document.getElementById("big");
@@ -128,7 +273,7 @@ PHOTOS.forEach(([file, style], i) => {
   const tile = document.createElement("button");
   const img = document.createElement("img");
   img.src = "assets/" + file;
-  img.alt = style + " nail assets/ " + (i + 1);
+  img.alt = style + " nail design " + (i + 1);
   tile.dataset.style = style;
   img.loading = "lazy";
   img.onerror = () => { tile.textContent = "Add " + file; tile.disabled = true; };
